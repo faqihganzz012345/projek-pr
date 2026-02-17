@@ -22,7 +22,6 @@ alpha.ultimate(nagashadow)
 alpha.ultimate(nagashadow)
 ravaela.critical(nagashadow)
 ravaela.ultimate(alpha)
-ravaela.ultimate(xevana)
 nagashadow.critical(xevana)
 alpha.ultimate(nagashadow)
 

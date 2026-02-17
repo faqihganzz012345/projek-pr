@@ -1,7 +1,7 @@
 data_mahasiswa = []
 
 def tambah_data():
-      
+    
     print("\n--- TAMBAH DATA MAHASISWA ---")
     nim = input("Masukkan NIM: ")
     nama = input("Masukkan Nama: ")
@@ -21,8 +21,8 @@ def tampilkan_data():
         print("Belum ada data mahasiswa.")
     else:
 
-        for i, mhs in enumerate(data_mahasiswa, start=1):
-            print(f"{i}. NIM: {mhs['nim']}, Nama: {mhs['nama']}, Jurusan: {mhs['jurusan']}")
+        for index, mhs in enumerate(data_mahasiswa, start=1):
+            print(f"{index}. NIM: {mhs['nim']}, Nama: {mhs['nama']}, Jurusan: {mhs['jurusan']}")
 
 def ubah_data():
     
@@ -82,11 +82,11 @@ def hapus_data():
 while True:
     print("\n========== MENU PROGRAM DATA MAHASISWA ==========")
     print("1. Tambah Data Mahasiswa")
-    print("2. DAFTAR Data Mahasiswa")
+    print("2. Daftar Data Mahasiswa")
     print("3. Ubah Data Mahasiswa")
     print("4. Hapus Data Mahasiswa")
     print("5. Keluar")
-    print("==============================================")
+    print("=" *45)
     
     pilihan = input("Masukkan pilihan Anda (1-5): ")
     
